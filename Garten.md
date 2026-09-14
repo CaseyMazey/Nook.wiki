@@ -6,12 +6,13 @@ Ein ruhiger, illustrierter "Bilderbuch-Garten" zum Sammeln und Anschauen — kei
 
 ## ⚠️ Ganz früher Entwicklungsstand
 
-Der Garten steckt noch sehr am Anfang. **Bisher funktioniert nur:**
+Der Garten steckt noch sehr am Anfang. **Bisher funktioniert:**
 
 - Pflanzen im Anzuchtfeld anziehen (Samen → Keimling → junge Pflanze → ausgewachsen)
 - Ausgewachsene Pflanzen in den Garten ziehen und dort frei verteilen/verschieben
+- Pflanzendex in einer ersten, rudimentären Grundversion
 
-Alles Weitere unten (Pflanzendex, Pflanzenstand) ist geplant, aber **noch nicht nutzbar** — die Beschreibung zeigt die Zielvorstellung, nicht den aktuellen Stand.
+Pflanzenstand (siehe unten) ist geplant, aber **noch nicht nutzbar** — die Beschreibung dort zeigt die Zielvorstellung, nicht den aktuellen Stand.
 
 ## Anzuchtfeld *(funktioniert bereits)*
 
@@ -25,9 +26,9 @@ Das dauert insgesamt ca. 30 Minuten reale Zeit und läuft auch weiter, während 
 
 Blumen, Obst und Nüsse — mehrere davon mit unterschiedlichen Farbvarianten und seltenen **"Shiny"**-Varianten. Welche Farbe eine Pflanze bekommt, wird beim Pflanzen einmalig ausgewürfelt und bleibt danach fest.
 
-## Pflanzendex *(geplant, noch nicht verfügbar)*
+## Pflanzendex *(rudimentäre Grundversion)*
 
-Soll später jede erstmals platzierte Pflanze bzw. Farbvariante automatisch festhalten — mit Bild, Name, entdeckten Varianten und Erstentdeckungsdatum. Aktuell noch nicht umgesetzt.
+Hält jede erstmals platzierte Pflanze bzw. Farbvariante automatisch fest — mit Bild, Name, entdeckten Varianten und Erstentdeckungsdatum. Die Grundfunktion steht, wird aber noch weiter ausgebaut und ist noch nicht final.
 
 ## Pflanzenstand *(geplant, noch nicht verfügbar)*
 

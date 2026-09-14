@@ -8,8 +8,8 @@ Ein kleiner, lokaler Cozy-Game-Hub — für kurze Pausen, nicht für stundenlang
 - **Memory**
 - **Snake** — bringt ein eigenes Haustier für Cozy Home mit
 - **Neon Dodge**
-- **Flashcard Battle** *(in Arbeit)*
-- **Debug Hero** *(in Arbeit)*
+- **Flashcard Battle** *(geplant, noch nicht spielbar)*
+- **Debug Hero** *(geplant, noch nicht spielbar)*
 - **Cozy Home** (virtuelles Haustier, siehe unten)
 
 Jede Spielkarte zeigt Icon, Beschreibung, zwei Kurzstatistiken sowie Spielen- und Statistik-Buttons. Über die Suche findest du Spiele nach Titel.

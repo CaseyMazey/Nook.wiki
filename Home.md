@@ -28,7 +28,7 @@ Dieses Wiki erklärt **wie du die einzelnen Bereiche benutzt**. Für Installatio
 ## 📁 Projekte, Garten & Spiele
 
 - [Projekte](Projekte) — langfristige Vorhaben im Projektwald
-- [Garten](Garten) — ruhiger Sammel-Garten mit über 70 Pflanzenarten *(ganz früher Entwicklungsstand — bisher funktioniert nur Anpflanzen & Verteilen)*
+- [Garten](Garten) — ruhiger Sammel-Garten mit über 70 Pflanzenarten *(ganz früher Entwicklungsstand — bisher Anpflanzen, Verteilen & eine rudimentäre Pflanzendex-Grundversion)*
 - [Spiele](Spiele) — kleiner Cozy-Game-Hub inkl. virtuellem Haustier
 
 ## 🧰 Werkzeuge & Einrichtung
