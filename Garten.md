@@ -4,7 +4,16 @@ Ein ruhiger, illustrierter "Bilderbuch-Garten" zum Sammeln und Anschauen — kei
 
 > Nicht zu verwechseln mit dem [Finanzgarten](Finanzgarten) in Budget — dieser Garten hat nichts mit deinen Finanzen zu tun, sondern ist ein eigenständiger Sammel-Bereich.
 
-## Anzuchtfeld
+## ⚠️ Ganz früher Entwicklungsstand
+
+Der Garten steckt noch sehr am Anfang. **Bisher funktioniert nur:**
+
+- Pflanzen im Anzuchtfeld anziehen (Samen → Keimling → junge Pflanze → ausgewachsen)
+- Ausgewachsene Pflanzen in den Garten ziehen und dort frei verteilen/verschieben
+
+Alles Weitere unten (Pflanzendex, Pflanzenstand) ist geplant, aber **noch nicht nutzbar** — die Beschreibung zeigt die Zielvorstellung, nicht den aktuellen Stand.
+
+## Anzuchtfeld *(funktioniert bereits)*
 
 Neue Pflanzen wachsen zunächst im Anzuchtfeld, in vier sichtbaren Stufen:
 
@@ -12,20 +21,20 @@ Neue Pflanzen wachsen zunächst im Anzuchtfeld, in vier sichtbaren Stufen:
 
 Das dauert insgesamt ca. 30 Minuten reale Zeit und läuft auch weiter, während der Garten geschlossen ist — kein Zeitdruck, kein Verpassen. Erst ausgewachsene Pflanzen lassen sich per Drag in deinen Garten umpflanzen und dort danach frei verschieben.
 
-## Über 70 Pflanzenarten
+## Über 70 Pflanzenarten *(zur Auswahl beim Anpflanzen)*
 
 Blumen, Obst und Nüsse — mehrere davon mit unterschiedlichen Farbvarianten und seltenen **"Shiny"**-Varianten. Welche Farbe eine Pflanze bekommt, wird beim Pflanzen einmalig ausgewürfelt und bleibt danach fest.
 
-## Pflanzendex
+## Pflanzendex *(geplant, noch nicht verfügbar)*
 
-Jede erstmals platzierte Pflanze bzw. Farbvariante wird automatisch in deinem Pflanzendex festgehalten — mit Bild, Name, entdeckten Varianten und Erstentdeckungsdatum. Unentdecktes zeigt sich als "???".
+Soll später jede erstmals platzierte Pflanze bzw. Farbvariante automatisch festhalten — mit Bild, Name, entdeckten Varianten und Erstentdeckungsdatum. Aktuell noch nicht umgesetzt.
 
-## Pflanzenstand
+## Pflanzenstand *(geplant, noch nicht verfügbar)*
 
-Optionale, kleine Gartenrätsel: Ziehe eine passende Pflanze (z. B. nach Farbe, Jahreszeit oder "essbar") in die Drop-Zone, um ein Rätsel zu lösen — danach wird ein neues, zufälliges Rätsel aktiv.
+Sollen später kleine, optionale Gartenrätsel werden: eine passende Pflanze (z. B. nach Farbe, Jahreszeit oder "essbar") in eine Drop-Zone ziehen. Aktuell noch nicht umgesetzt.
 
 ## Der Ton des Gartens
 
 Kein Verwelken, kein Zeitdruck, keine tägliche Pflicht, keine Benachrichtigungen. Der Garten bleibt bewusst frei von jeder Art von Gamification-Druck — er soll ein Ort sein, den du gerne besuchst, keine weitere Aufgabe.
 
-*Weitere Bewohner und Ereignisse (u. a. eine Gartenkatze, gelegentliche kleine Überraschungen) sind für die Zukunft geplant.*
+*Weitere Bewohner und Ereignisse (u. a. eine Gartenkatze, gelegentliche kleine Überraschungen) sind für eine noch fernere Zukunft geplant.*

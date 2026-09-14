@@ -10,7 +10,7 @@ Dieses Wiki erklärt **wie du die einzelnen Bereiche benutzt**. Für Installatio
 
 - [Heute](Heute) — Startseite mit Unterrichtsblöcken, Aufgaben, Gruppenpflichten, Mini-Kalender, Wetter und mehr
 - [Pinnwand](Pinnwand) — freie Notizzettel, Checklisten, Code-Schnipsel, Berichtsheft
-- [Kalender](Kalender) — Termine, Serien, Feiertage, optionale Google-Calendar-Anbindung
+- [Kalender](Kalender) — Termine, Serien, Feiertage, optionale Google-Calendar-Anbindung *(in Bearbeitung)*
 
 ## 💰 Finanzen
 
@@ -28,7 +28,7 @@ Dieses Wiki erklärt **wie du die einzelnen Bereiche benutzt**. Für Installatio
 ## 📁 Projekte, Garten & Spiele
 
 - [Projekte](Projekte) — langfristige Vorhaben im Projektwald
-- [Garten](Garten) — ruhiger Sammel-Garten mit über 70 Pflanzenarten
+- [Garten](Garten) — ruhiger Sammel-Garten mit über 70 Pflanzenarten *(ganz früher Entwicklungsstand — bisher funktioniert nur Anpflanzen & Verteilen)*
 - [Spiele](Spiele) — kleiner Cozy-Game-Hub inkl. virtuellem Haustier
 
 ## 🧰 Werkzeuge & Einrichtung
