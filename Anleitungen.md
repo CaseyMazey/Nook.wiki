@@ -8,15 +8,20 @@ Ein **Buch** ist deine oberste Organisationsebene, mit eigener Einbandfarbe und 
 
 Farben werden dauerhaft in deiner persönlichen Bibliothek gespeichert und lassen sich für weitere Bücher wiederverwenden.
 
-In der Kapitelübersicht kannst du Kapitel direkt bearbeiten, exportieren, löschen oder favorisieren und ihre **Reihenfolge per Drag & Drop** am Griff (⋮⋮) ändern — mit Maus, Touch oder den Pfeiltasten.
+In der Kapitelübersicht kannst du Kapitel direkt bearbeiten, exportieren, löschen oder favorisieren und ihre **Reihenfolge per Drag & Drop** am Griff (⋮⋮) ändern — mit Maus, Touch oder den Pfeiltasten. Über das Kapitelmenü lassen sich Kapitel außerdem **duplizieren** und **in ein anderes Buch verschieben**.
+
+Ohne gewähltes Buch zeigt die Bibliothek deine **Favoriten** und **zuletzt geöffneten Kapitel**. Nach dem Neuladen geht es dort weiter, wo du zuletzt gelesen hast.
 
 ## Kapitel schreiben
 
-Der Editor bietet drei Ansichten: **Bearbeiten**, **Geteilt** (Editor und Live-Vorschau nebeneinander) und **Vorschau**. Schnellbausteine fügen Überschriften, Listen, Codeblöcke, Markierungen und Querverweise ein — markierter Text wird dabei eingerahmt. Ungespeicherte Änderungen gehen beim Schließen nicht versehentlich verloren.
+Der Editor bietet drei Ansichten: **Bearbeiten**, **Geteilt** (Editor und Live-Vorschau nebeneinander) und **Vorschau**. Schnellbausteine fügen Überschriften, Listen, Codeblöcke, Markierungen und Querverweise ein — markierter Text wird dabei eingerahmt. Ungespeicherte Änderungen gehen beim Schließen nicht versehentlich verloren, und nach einem Absturz wird dir dein Entwurf zum Wiederherstellen angeboten.
+
+Tastenkürzel: **Strg+B** fett, **Strg+I** kursiv, **Strg+K** Link, **Strg+S** speichern, **Tab / Shift+Tab** ein- und ausrücken.
 
 Unterstützt werden unter anderem:
 
-- Überschriften, Listen, Tabellen (inkl. Spaltenausrichtung), Links, Fett/Kursiv, Markierungen `==so==`
+- Überschriften, verschachtelte Listen, Tabellen (inkl. Spaltenausrichtung), Zitate, Links, Fett/Kursiv/Durchgestrichen, Markierungen `==so==`
+- **Checklisten** `- [ ]`, die du beim Lesen direkt abhaken kannst
 - Codeblöcke mit **Syntax-Highlighting**, Kopieren-Button, Bookmarks und Featured Snippet
 - **Querverweise** zwischen Kapiteln: `[[Kapitel]]`, `[[Buch/Kapitel]]` oder `[[Kapitel|Anzeigetext]]`
 
@@ -30,7 +35,8 @@ Unterstützt werden unter anderem:
 ## Wiederfinden
 
 - **Favoriten** für häufig gebrauchte Kapitel
-- **Volltextsuche** über alle Bücher hinweg — die Seitenleiste zeigt dabei Treffer je Buch und passende Codeblöcke zum direkten Kopieren
+- **Volltextsuche** über alle Bücher hinweg, nach Relevanz sortiert und mit Textauszug — die Seitenleiste zeigt dabei Treffer je Buch und passende Codeblöcke zum direkten Kopieren
+- **Tags** sind überall anklickbar und zeigen alle Kapitel mit diesem Tag
 
 ## Export & Import
 
